@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Windsor Appliance Rentals — Affordable Washer & Dryer Rentals in Windsor, ON</title>
+  <meta name="description" content="Washer & dryer rentals in Windsor, Ontario. Free delivery, installation and repairs. Rent a full set from $60/month. Fast local service." />
+  <meta name="keywords" content="washer rental windsor, dryer rental windsor, appliance rental windsor, washer dryer rental" />
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    :root{
+      --blue-900:#12325a; --blue-600:#1b3c73; --blue-300:#a8d0f0; --bg:#f7fbff; --muted:#6b7280; --radius:14px;
+      --container:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; background:var(--bg); color:var(--blue-900)}
+    a{color:inherit}
+    .wrap{max-width:var(--container);margin:32px auto;padding:0 20px}
+
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{height:72px;width:72px;border-radius:10px;background:#fff;padding:8px;box-shadow:0 6px 18px rgba(27,60,115,.08)}
+    .brand h1{font-size:20px;margin:0;line-height:1}
+    .brand p{margin:0;font-size:12px;color:var(--muted)}
+
+    nav{display:flex;gap:16px;align-items:center}
+    .btn{background:var(--blue-600);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 480px;gap:28px;align-items:center;padding:28px 0}
+    .hero-card{background:#fff;padding:28px;border-radius:var(--radius);box-shadow:0 10px 30px rgba(17,24,39,.06)}
+    .eyebrow{display:inline-block;background:linear-gradient(90deg,var(--blue-300),#e3f0ff);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--blue-900);font-weight:700}
+    .hero h2{margin:14px 0 8px;font-size:34px;color:var(--blue-900)}
+    .sub{color:var(--muted);line-height:1.45}
+
+    .pricing{display:flex;gap:12px;margin-top:18px}
+    .price-box{flex:1;background:linear-gradient(180deg,#ffffff,#f9fbff);padding:16px;border-radius:12px;border:1px solid rgba(27,60,115,.06)}
+    .price-box h3{margin:0;font-size:18px}
+    .price{font-size:26px;margin-top:8px;color:var(--blue-600);font-weight:800}
+
+    form .field{display:flex;flex-direction:column;margin-top:12px}
+    label{font-size:13px;color:var(--muted);margin-bottom:6px}
+    input,select,textarea{padding:10px;border-radius:10px;border:1px solid #e6eefc;font-size:14px}
+    .small{font-size:13px;color:var(--muted)}
+    .cta-row{display:flex;gap:10px;margin-top:14px}
+
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0}
+    .feature{background:#fff;padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(17,24,39,.04)}
+    .feature h4{margin:0 0 10px}
+    .feature p{margin:0;color:var(--muted)}
+
+    .how{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:28px 0}
+    .steps{background:#fff;padding:18px;border-radius:12px}
+
+    footer{margin-top:28px;padding:24px 0;color:var(--muted);border-top:1px solid rgba(17,24,39,.04)}
+
+    /* responsive */
+    @media (max-width:980px){.hero{grid-template-columns:1fr}.features{grid-template-columns:repeat(2,1fr)}.how{grid-template-columns:1fr}}
+    @media (max-width:560px){.features{grid-template-columns:1fr}.brand img{height:56px;width:56px}.hero h2{font-size:24px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <!-- logo (local file) -->
+        <img src="/mnt/data/A_logo_for_Windsor_Appliance_Rentals_is_presented_.png" alt="Windsor Appliance Rentals logo" />
+        <div>
+          <h1>Windsor Appliance Rentals</h1>
+          <p>Affordable washer & dryer rentals — Windsor, ON</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#pricing">Pricing</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn" href="#book">Book Now</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <span class="eyebrow">Local · Fast Setup</span>
+          <h2>Rent a Washer & Dryer in Windsor — from <strong>$60/mo</strong></h2>
+          <p class="sub">No big upfront cost. We deliver, install and repair. Flexible month-to-month after the first 12 months. Perfect for students, renters, and landlords.</p>
+
+          <div class="pricing" id="pricing">
+            <div class="price-box">
+              <h3>Full Set</h3>
+              <div class="price">$60 / month</div>
+              <p class="small">Includes delivery, installation & repairs.</p>
+            </div>
+            <div class="price-box">
+              <h3>Washer Only</h3>
+              <div class="price">$35 / month</div>
+              <p class="small">Front-load or top-load (as available).</p>
+            </div>
+            <div class="price-box">
+              <h3>Dryer Only</h3>
+              <div class="price">$35 / month</div>
+              <p class="small">Electric dryers included.</p>
+            </div>
+          </div>
+
+          <p class="small" style="margin-top:16px">Areas served: Windsor, LaSalle, Tecumseh. Call or text for same-day setup when available.</p>
+        </div>
+
+        <aside>
+          <div class="hero-card">
+            <h3 id="book">Book Your Rental</h3>
+            <form id="bookingForm" onsubmit="handleSubmit(event)">
+              <div class="field"><label for="name">Full name</label><input id="name" name="name" required /></div>
+              <div class="field"><label for="phone">Phone or text</label><input id="phone" name="phone" required /></div>
+              <div class="field"><label for="address">Address</label><input id="address" name="address" required /></div>
+              <div class="field"><label for="product">Choose</label>
+                <select id="product" name="product">
+                  <option value="set">Washer & Dryer Set — $60/mo</option>
+                  <option value="washer">Washer Only — $35/mo</option>
+                  <option value="dryer">Dryer Only — $35/mo</option>
+                </select>
+              </div>
+              <div class="field"><label for="date">Preferred delivery date</label><input type="date" id="date" name="date" /></div>
+
+              <div class="cta-row">
+                <button class="btn" type="submit">Request Booking</button>
+                <a class="small" href="tel:+1-000-000-0000">Call: (your number)</a>
+              </div>
+              <p class="small" style="margin-top:10px">We will contact you to confirm details. No credit check.</p>
+            </form>
+          </div>
+        </aside>
+      </section>
+
+      <section>
+        <div class="features">
+          <div class="feature">
+            <h4>Free Installation</h4>
+            <p>We deliver and install units at no charge. Quick, safe hookups.</p>
+          </div>
+          <div class="feature">
+            <h4>Maintenance & Repairs</h4>
+            <p>Included in your monthly price — we fix or replace when needed.</p>
+          </div>
+          <div class="feature">
+            <h4>Flexible Terms</h4>
+            <p>12‑month minimum, then month-to-month. Early termination options available.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="how" id="how">
+        <div class="steps">
+          <h3>How it works</h3>
+          <ol>
+            <li>Choose your plan and book online or call.</li>
+            <li>We deliver and install at an agreed time.</li>
+            <li>Pay monthly. Call us for maintenance — we fix it.</li>
+          </ol>
+        </div>
+        <div class="steps">
+          <h3>Why rent?</h3>
+          <p class="small">No large up-front purchase. Great for short-term rentals, students, or if you need an extra set without the hassle.</p>
+          <h4 style="margin-top:12px">Add‑ons & Upsells</h4>
+          <ul class="small">
+            <li>Priority install — $20</li>
+            <li>Move service — $40</li>
+            <li>Emergency replacement plan — $10/month</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <div class="hero-card" id="faq">
+          <h3>FAQ</h3>
+          <p><strong>Q:</strong> How fast can you deliver?<br><strong>A:</strong> Same or next day in most cases for Windsor & nearby areas.</p>
+          <p><strong>Q:</strong> What about damages?<br><strong>A:</strong> Normal wear is covered. Negligence or damage may incur a replacement fee ($250–$350).</p>
+          <p><strong>Q:</strong> Payment methods?<br><strong>A:</strong> e‑transfer, credit card, or pre-authorized monthly payments.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <strong>Windsor Appliance Rentals</strong><br>
+          Serving Windsor, LaSalle & Tecumseh
+        </div>
+        <div style="text-align:right">
+          <div class="small">Call/Text: (your number)</div>
+          <div class="small">Email: <a href="mailto:hello@windsorappliancerentals.ca">hello@windsorappliancerentals.ca</a></div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const form = document.getElementById('bookingForm');
+      const data = new FormData(form);
+      const payload = Object.fromEntries(data.entries());
+      // For demo: open email client prefilled
+      const subject = encodeURIComponent('Booking request: '+payload.name+' — '+payload.product);
+      const body = encodeURIComponent('Name: '+payload.name+'%0APhone: '+payload.phone+'%0AAddress: '+payload.address+'%0AProduct: '+payload.product+'%0ADate: '+payload.date);
+      window.location.href = `mailto:hello@windsorappliancerentals.ca?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
